@@ -10,7 +10,7 @@ Algumas coisas que fiz por lá:
 - Desenvolvi, com o time de design, componentes de interface reutilizados em todos os produtos.
 - Provisionei recursos na AWS, como Lambda e CloudWatch, para automação e monitoramento.
 
-Trato o produto como meu, da conversa com design ao monitoramento em produção. Cada linha que escrevo leva em conta quem usa hoje e quem vai manter depois.
+Participo diretamente das decisões de arquitetura, muitas com autonomia e outras em parceria com arquitetos. Trato o produto como meu, da conversa com design ao monitoramento em produção. Cada linha que escrevo leva em conta quem usa hoje e quem vai manter depois.
 
 Ensino o que domino e vou atrás do que ainda não domino, sempre junto com o time. Quando vejo algo que pode melhorar, proponho e ajudo a fazer.
 

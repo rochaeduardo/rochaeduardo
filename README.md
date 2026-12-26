@@ -10,7 +10,7 @@ Some of what I have done there:
 - Built interface components with the design team, reused across all products.
 - Set up AWS resources, such as Lambda and CloudWatch, for automation and monitoring.
 
-I take ownership of the product, from conversations with design to monitoring in production. I write every line with today’s users and tomorrow’s maintainers in mind.
+I am directly involved in architecture decisions, many made with autonomy and others in partnership with architects. I take ownership of the product, from conversations with design to monitoring in production. I write every line with today’s users and tomorrow’s maintainers in mind.
 
 I teach what I know well and keep learning what I don’t, always alongside the team. When I see something that could be better, I propose a change and help make it happen.
 
