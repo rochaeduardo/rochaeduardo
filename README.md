@@ -26,7 +26,12 @@ Day to day, I work with:
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/angular-light.svg"><img src="assets/angular-dark.svg" height="32" alt="Angular"></picture>
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/ngrx-light.svg"><img src="assets/ngrx-dark.svg" height="32" alt="NgRx"></picture>
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/jest-light.svg"><img src="assets/jest-dark.svg" height="32" alt="Jest"></picture>
+<br>
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/aws-light.svg"><img src="assets/aws-dark.svg" height="32" alt="AWS"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/lambda-light.svg"><img src="assets/lambda-dark.svg" height="32" alt="Lambda"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/sns-light.svg"><img src="assets/sns-dark.svg" height="32" alt="SNS"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/sqs-light.svg"><img src="assets/sqs-dark.svg" height="32" alt="SQS"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/cloudwatch-light.svg"><img src="assets/cloudwatch-dark.svg" height="32" alt="CloudWatch"></picture>
 
 The short answer to most architecture questions is “it depends”. The long one makes for a good conversation.
 
