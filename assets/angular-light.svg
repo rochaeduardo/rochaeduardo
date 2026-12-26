@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="103" height="32" viewBox="0 0 103 32" role="img" aria-label="Angular">
+  <rect x=".5" y=".5" width="102" height="31" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <path transform="translate(11 7) scale(.75)" fill="#dd0031" d="M16.712 17.711H7.288l-1.204 2.916L12 24l5.916-3.373-1.204-2.916ZM14.692 0l7.832 16.855.814-12.856L14.692 0ZM9.308 0 .662 3.999l.814 12.856L9.308 0Zm-.405 13.93h6.198L12 6.396 8.903 13.93Z"/>
+  <text x="37" y="21" textLength="53" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14" font-weight="500" fill="#1f2328">Angular</text>
+</svg>

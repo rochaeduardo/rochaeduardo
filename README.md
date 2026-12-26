@@ -1,58 +1,34 @@
-<p align="right">
-  <a href="README.pt-br.md" style="display: inline-flex; align-items: center; gap: 4px;">
-    <img src="https://img.icons8.com/color/48/brazil.png" height="16" style="vertical-align: middle;"/> 
-    <span>Portuguese</span>
-  </a>
-</p>
+<p align="right"><b>English</b> · <a href="README.pt-br.md">Português</a></p>
 
-<div align="center">
-  <h1>👋 Hello, I'm Eduardo Rocha</h1>
-  <p>Full-Stack Developer | Java | Spring | Angular | Node.js | AWS</p>
-  <a href="https://rochaeduardo.com.br/" target="_blank">Visit My Website</a>
-</div>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/header-en-light.svg"><img src="assets/header-en-dark.svg" width="100%" alt="Eduardo Rocha, Senior Full-Stack Developer"></picture></p>
 
-## About Me
+I have been building software since 2020, and today my focus is back-end development with Java and Spring. I joined **TownSq** in 2022, where I also work with Angular and AWS. It is an international environment, and I use English when the job calls for it.
 
-<p align="center">
-  I'm a versatile Full-Stack Developer with a strong command of multiple technologies. My expertise spans both the front-end and back-end, enabling me to create end-to-end solutions with ease.
-</p>
+Some of what I have done there:
 
-<div align="center">
-  <h3>Skills:</h3>
-  <p>Java and Spring for back-end development</p>
-  <p>Angular for front-end development</p>
-  <p>Node.js for server-side scripting</p>
-  <p>AWS for cloud-based solutions</p>
-</div>
+- Took part in the migration from Morphia to Spring Data, with a significant performance gain.
+- Built interface components with the design team, reused across all products.
+- Set up AWS resources, such as Lambda and CloudWatch, for automation and monitoring.
 
-<p align="center">
-  I'm passionate about crafting web applications that deliver exceptional user experiences. Whether it's optimizing server performance or designing intuitive user interfaces, I'm dedicated to creating web solutions that make a difference.
-</p>
+I take ownership of the product, from conversations with design to monitoring in production. I write every line with today’s users and tomorrow’s maintainers in mind.
 
-<p align="center">
-  Feel free to connect with me on <a href="https://www.linkedin.com/in/eduardojrrocha/" target="_blank">LinkedIn</a> or explore my projects on <a href="https://rochaeduardo.com.br/" target="_blank">my personal website</a>.
-</p>
-<br><br>
+I teach what I know well and keep learning what I don’t, always alongside the team. When I see something that could be better, I propose a change and help make it happen.
 
+Day to day, I work with:
 
-<div style="display: inline_block"><br>
-<img align="center" alt="rocha-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-<img align="center" alt="rocha-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-<img align="center" alt="rocha-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-<img align="center" alt="rocha-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-<img align="center" alt="rocha-Java" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
-<img align="center" alt="rocha-Spring" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg">                     <img align="center" alt="rocha-Angular" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg">
-<img align="center" alt="rocha-IONIC" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ionic/ionic-original.svg">
-</div>
-   
-##
-<div> 
-<a href="https://www.rochaeduardo.com.br/" target="_blank"><img alt="Website" src="https://img.shields.io/website?logoColor=green&style=for-the-badge&up_color=blue&up_message=Portf%C3%B3lio&url=https%3A%2F%2Frochaeduardo.com.br"/></a>
-<a href = "mailto:contato@rochaeduardo.com.br"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="https://www.linkedin.com/in/eduardojrrocha/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-</div>
-   
-![Snake animation](https://github.com/rochaeduardo/rochaeduardo/blob/output/github-contribution-grid-snake.svg)
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/java-light.svg"><img src="assets/java-dark.svg" height="32" alt="Java"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/spring-boot-light.svg"><img src="assets/spring-boot-dark.svg" height="32" alt="Spring Boot"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/junit-light.svg"><img src="assets/junit-dark.svg" height="32" alt="JUnit"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/spring-data-light.svg"><img src="assets/spring-data-dark.svg" height="32" alt="Spring Data"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/mongodb-light.svg"><img src="assets/mongodb-dark.svg" height="32" alt="MongoDB"></picture>
+<br>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/typescript-light.svg"><img src="assets/typescript-dark.svg" height="32" alt="TypeScript"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/angular-light.svg"><img src="assets/angular-dark.svg" height="32" alt="Angular"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/ngrx-light.svg"><img src="assets/ngrx-dark.svg" height="32" alt="NgRx"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/jest-light.svg"><img src="assets/jest-dark.svg" height="32" alt="Jest"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/aws-light.svg"><img src="assets/aws-dark.svg" height="32" alt="AWS"></picture>
 
+The short answer to most architecture questions is “it depends”. The long one makes for a good conversation.
 
-Thanks for visiting my GitHub profile! 😄
+<a href="https://www.linkedin.com/in/eduardojrrocha/"><img src="assets/talk-en.svg" height="40" alt="Get in touch (LinkedIn)"></a>
+<a href="https://rochaeduardo.com.br"><picture><source media="(prefers-color-scheme: light)" srcset="assets/portfolio-en-light.svg"><img src="assets/portfolio-en-dark.svg" height="40" alt="View portfolio"></picture></a>
